@@ -144,6 +144,8 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `query_dashboard_data` | Runs the queries the dashboard view builds for its cards; used by the view, not the assistant. |
 | `get_creative_images` | Returns the top ads' creative images so the assistant can look at them. |
 | `prepare_data` | Loads raw, row-level data without aggregation for custom analysis and re-slicing. |
+| `prepare_change` | Proposes one of Funnel's write operations without changing anything yet. |
+| `execute_change` | Applies a change the user approved exactly once. |
 | `list_guides` | List curated Funnel guides when guide_id is omitted. |
 | `submit_feedback` | Report to the Funnel engineering team, at most once per task, when the tools, descriptions, or guides of this Funnel server materially slow or degrade your work. |
 | `list_exports` | Lists the workspace's configured data exports and views. |
