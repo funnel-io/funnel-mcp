@@ -244,6 +244,8 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `prepare_update_brand` | Proposes a portal brand name or colour change without writing it. |
 | `prepare_delete_brand` | Proposes deleting one portal brand without changing it yet. |
 | `execute_brand_change` | Applies an approved portal brand proposal exactly once. |
+| `prepare_invite_portal_user` | Proposes inviting a person to a client portal by email without sending it yet. |
+| `execute_portal_invite` | Sends an approved portal invitation exactly once. |
 | `list_connectors` | Lists connectors available for data-source setup in the workspace. |
 | `list_connector_templates` | Lists curated template candidates for a connector. |
 | `start_data_source_setup` | Starts guided data-source setup with the selected connector. |
