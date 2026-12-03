@@ -161,6 +161,7 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `prepare_create_view` | Proposes a Data Studio, Tableau or Power BI view of workspace data without creating it. |
 | `prepare_set_export_enabled` | Proposes turning an export on or off without changing it. |
 | `prepare_run_export` | Proposes running an export now without running it. |
+| `prepare_restore_export` | Proposes restoring an export deleted in the last 30 days without restoring it. |
 | `execute_export_change` | Applies an approved export proposal exactly once. |
 | `list_budgets` | Lists the workspace's configured Plan budgets. |
 | `list_archived_budgets` | Lists the workspace's archived Plan budgets. |
