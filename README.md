@@ -269,6 +269,12 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `reconfigure_data_source` | Changes a Data Source's curated template after explicit user approval. |
 | `delete_data_source` | Soft-deletes a Data Source after explicit user approval. |
 | `restore_data_source` | Restores a soft-deleted Data Source after explicit user approval. |
+| `get_file_import_source` | Reads a File Import source: how files reach it (its inbox address or webhook), its definition and its files. |
+| `guess_file_import_definition` | Guesses a File Import definition and previews rows from one of a source's files, without saving. |
+| `prepare_create_file_import_source` | Proposes creating a File Import source that takes uploads, email or a webhook, for approval. |
+| `prepare_update_file_import_definition` | Proposes saving a File Import source's definition for approval, checked against its newest file. |
+| `prepare_add_file_import_file` | Proposes adding a file at an https link to a webhook File Import source, for approval. |
+| `execute_file_import_change` | Makes an approved File Import change: creates a source, saves a definition or adds a file. |
 
 ## Resources
 
