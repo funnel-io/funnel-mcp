@@ -134,6 +134,7 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `list_workspaces` | Lists Funnel workspaces accessible to the current user, grouped by subscription. |
 | `load_workspace` | Loads a workspace's available data: ad platforms, dimensions (campaign name, country, ad group, etc.), measures (spend, clicks, impressions), and metrics (CPC, CTR, ROAS, etc.). |
 | `get_workspace_context` | Retrieves workspace context — administrator-authored conventions, business rules, and domain terminology — to improve analysis accuracy and terminology alignment. |
+| `get_subscription_context` | Reads the instructions of the workspace's subscription, which apply in every workspace of it. |
 | `search_fields` | Finds dimensions, measures, metrics, and connected Data Sources in a workspace. |
 | `get_dimension_values` | Returns actual values for a dimension field within a date range. |
 | `query_data` | Queries advertising data and stores named session tables for follow-up analysis. |
@@ -202,6 +203,10 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `prepare_remove_workspace` | Proposes removing a workspace, named for approval, without removing it. |
 | `execute_remove_workspace` | Removes the workspace one explicitly approved proposal names. |
 | `list_workspace_users` | Lists a workspace's members with their emails and workspace roles. |
+| `prepare_save_subscription_instruction` | Proposes a new subscription instruction for approval without saving it. |
+| `prepare_update_subscription_instruction` | Proposes changing one subscription instruction for approval without changing it. |
+| `prepare_delete_subscription_instruction` | Proposes deleting one subscription instruction for approval without deleting it. |
+| `execute_subscription_instruction_change` | Saves, updates or deletes the subscription instruction one explicitly approved proposal names. |
 | `prepare_delete_field` | Proposes deleting one custom field for approval without deleting it. |
 | `execute_field_change` | Deletes an approved custom field; it does not check where the field is used. |
 | `copy_fields` | Copies custom fields from another workspace in the same subscription, after a dry-run check. |
