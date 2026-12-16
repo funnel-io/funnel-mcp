@@ -228,6 +228,7 @@ Funnel uses OAuth 2.0. Your MCP client sends you to Funnel to sign in on first u
 | `prepare_update_dashboard_cards` | Proposes changes to a dashboard's existing cards, such as commentary text or a chart's metrics, leaving other cards as they are. |
 | `prepare_edit_dashboard_draft` | Proposes changes to a dashboard's draft for approval, leaving the live dashboard as it is. |
 | `prepare_publish_dashboard_draft` | Proposes publishing a dashboard's open draft, at the revision the user looked at, for approval. |
+| `prepare_delete_dashboard` | Proposes deleting a dashboard, with its draft and share links, for approval. |
 | `execute_dashboard_change` | Makes one explicitly approved dashboard change. |
 | `check_portal_dashboards` | Checks which dashboards could be added to a portal, without changing it. |
 | `list_brands` | Lists the portal brands of the workspace's subscription. |
